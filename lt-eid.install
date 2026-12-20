@@ -1,0 +1,16 @@
+_units='lt-eidd.socket lt-eidd.service lt-eid-signing-server.socket'
+
+post_install() {
+	systemctl --global --quiet enable $_units
+	cat <<'EOF'
+==> lt-eid needs pcscd to see the card readers. Unless it is already on:
+      systemctl enable --now pcscd.socket
+==> PIN dialogs need a graphical pinentry: install gcr, gtk3, or (Qt)
+    kguiaddons and kwindowsystem, unless the desktop already has them.
+==> lt-eidd starts with the next desktop login.
+EOF
+}
+
+pre_remove() {
+	systemctl --global --quiet disable $_units
+}
