@@ -1,10 +1,10 @@
 # Maintainer: Tadas Sasnauskas <tadas@yoyo.lt>
 
 pkgname=lt-eid
-pkgver=0.1.2
+pkgver=0.1.3
 pkgrel=1
 # The OpenSC snapshot of packaging/lt-eid.spec in v$pkgver, in full.
-_opensc_commit=768a7b0fa036de2aeb25f0de59e798c5534ddfb7
+_opensc_commit=50bc7b7bfcc3f084b1776ec4603be8c4d7978f1b
 pkgdesc='Lithuanian eID card access through one central daemon'
 arch=('x86_64')
 url='https://github.com/tadas-s/lt-eid'
@@ -26,8 +26,8 @@ backup=('opt/lt-eid/etc/opensc.conf')
 install=lt-eid.install
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz"
         "opensc-$_opensc_commit.tar.gz::https://github.com/OpenSC/OpenSC/archive/$_opensc_commit.tar.gz")
-sha256sums=('970aa7613838d670eae4e916d0b819cc5306e4f6217f8964a6fdcad623072e50'
-            '36f6cc55b01b729d1f3562b5fea781d3fac7e0c5d3d562f85e7e6af2f5b030ef')
+sha256sums=('92f8a45b7a15559a8e7e1d44cab41e2d735d0197e8a36c8bd0e54e7024b38488'
+            'b6110fef25e5e74de1e46f62a0930888a7c0e848ea819b548be0911eb2e71305')
 
 _ltdir=/opt/lt-eid
 _tools='opensc-tool opensc-explorer pkcs11-tool pkcs15-tool lteid-tool'

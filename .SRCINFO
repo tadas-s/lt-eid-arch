@@ -1,6 +1,6 @@
 pkgbase = lt-eid
 	pkgdesc = Lithuanian eID card access through one central daemon
-	pkgver = 0.1.2
+	pkgver = 0.1.3
 	pkgrel = 1
 	url = https://github.com/tadas-s/lt-eid
 	install = lt-eid.install
@@ -29,9 +29,9 @@ pkgbase = lt-eid
 	optdepends = kguiaddons: Qt PIN dialogs (pinentry-qt), with kwindowsystem
 	optdepends = kwindowsystem: Qt PIN dialogs (pinentry-qt), with kguiaddons
 	backup = opt/lt-eid/etc/opensc.conf
-	source = lt-eid-0.1.2.tar.gz::https://github.com/tadas-s/lt-eid/archive/refs/tags/v0.1.2.tar.gz
-	source = opensc-768a7b0fa036de2aeb25f0de59e798c5534ddfb7.tar.gz::https://github.com/OpenSC/OpenSC/archive/768a7b0fa036de2aeb25f0de59e798c5534ddfb7.tar.gz
-	sha256sums = 970aa7613838d670eae4e916d0b819cc5306e4f6217f8964a6fdcad623072e50
-	sha256sums = 36f6cc55b01b729d1f3562b5fea781d3fac7e0c5d3d562f85e7e6af2f5b030ef
+	source = lt-eid-0.1.3.tar.gz::https://github.com/tadas-s/lt-eid/archive/refs/tags/v0.1.3.tar.gz
+	source = opensc-50bc7b7bfcc3f084b1776ec4603be8c4d7978f1b.tar.gz::https://github.com/OpenSC/OpenSC/archive/50bc7b7bfcc3f084b1776ec4603be8c4d7978f1b.tar.gz
+	sha256sums = 92f8a45b7a15559a8e7e1d44cab41e2d735d0197e8a36c8bd0e54e7024b38488
+	sha256sums = b6110fef25e5e74de1e46f62a0930888a7c0e848ea819b548be0911eb2e71305
 
 pkgname = lt-eid
